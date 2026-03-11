@@ -1,0 +1,6 @@
+[submodule "py-rolyze"]
+	path = py-rolyze
+	url = git@github.com:owebeeone/py-rolyze.git
+[submodule "py-rolyze-demo"]
+	path = py-rolyze-demo
+	url = git@github.com:owebeeone/py-rolyze-demo.git
